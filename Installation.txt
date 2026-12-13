@@ -44,6 +44,18 @@ Enjoy.
 Dallas Simpson
 
 
+FOCUS MODE
+----------
+
+Clean PSP starts in Focus Mode. On the XMB, push the analog stick down
+to reveal the full list. Push it up to return to the selected item.
+Release the stick after either gesture. The view stays open or closed
+while you browse with the D-pad.
+
+The surrounding rows fade and slide into place without moving your
+selection. This also works inside submenus. No extra plugin is needed.
+
+
 INSTALLATION
 ------------
 
@@ -114,6 +126,9 @@ your existing plugin enabled. No second entry is needed.
    Go to Settings > Theme Settings > Theme. Choose the black preview
    with the white PS logo and CLEAN PSP lettering, then select Apply.
    Allow the menu to reload.
+
+   On the XMB, push the analog stick down to show the list, then up
+   to return to Focus Mode. Your selection should stay in place.
 
    To try the interactive wave, open Settings > Theme Settings >
    Background and choose Original. Keep Clean PSP selected under Theme.

@@ -9,9 +9,14 @@ Start with the ZIP. It includes the theme, CleanBootGo 1.1, both game launch fil
 **Requirements**  
 PSP Go running 6.61 ARK-4 with CXMB. Install ARK-4 and CXMB separately. Use the internal System Storage drive (`ef0:/`).
 
+## Focus Mode
+
+Clean PSP starts with just the selected item visible. On the XMB, **push the analog stick down** to reveal the full list. **Push it up** to return to Focus Mode. The surrounding items slide and fade into place while your selection stays put.
+
+Release the stick after either gesture. Your chosen view stays active as you browse with the D-pad, including inside submenus. The toggle is built into the theme.
+
 ## What changes
 
-- **Navigation** keeps the selected item in focus and gives the XMB smoother movement.
 - **Color** follows your selection in Theme Settings. The wave, the slide-down animation and the glow along the bottom share the same color against black.
 - **Interactive wave** responds to the shoulder buttons on the home screen. Tap **L** to send a crest from left to right or **R** to send it back. The wave eases into its usual rhythm after each sweep.
 - **Volume** appears as a rounded bar at the bottom center and fades away.
@@ -44,7 +49,7 @@ ef0:/PSP/CleanBoot/opening_plugin.rco
 ef0:/SEPLUGINS/CleanBootGo.prx
 ```
 
-Keep both files in `PSP/CleanBoot` together. Start a game from the XMB to check the intro. If you still see the standard intro, check the plugin entry and **Skip Sony Logos**. The [original guide](Installation.txt) includes the plugin locations, troubleshooting steps, CXMB setup and Dallas's note.
+Keep both files in `PSP/CleanBoot` together. Start a game from the XMB to check the intro. If you still see the standard intro, check the plugin entry and **Skip Sony Logos**. The [full guide](Installation.txt) includes the plugin locations, troubleshooting steps, CXMB setup and Dallas's note.
 
 To restore the standard interface, apply **Original** or your previous theme. Disable **CleanBootGo** separately in ARK's Plugins Manager and restart VSH to restore the normal game intro.
 
