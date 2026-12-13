@@ -115,6 +115,11 @@ your existing plugin enabled. No second entry is needed.
    with the white PS logo and CLEAN PSP lettering, then select Apply.
    Allow the menu to reload.
 
+   To try the interactive wave, open Settings > Theme Settings >
+   Background and choose Original. Keep Clean PSP selected under Theme.
+   On the home screen, tap L to send the wave from left to right or R
+   to send it back. Classic and wallpaper backgrounds stay unchanged.
+
    Check startup by restarting VSH with ARK active. Then launch a game
    from the normal XMB Game menu. Both should show the white PS logo
    on black. At startup the wave fades in behind it.

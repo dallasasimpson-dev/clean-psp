@@ -13,6 +13,7 @@ PSP Go running 6.61 ARK-4 with CXMB. Install ARK-4 and CXMB separately. Use the 
 
 - **Navigation** keeps the selected item in focus and gives the XMB smoother movement.
 - **Color** follows your selection in Theme Settings. The wave, the slide-down animation and the glow along the bottom share the same color against black.
+- **Interactive wave** responds to the shoulder buttons on the home screen. Tap **L** to send a crest from left to right or **R** to send it back. The wave eases into its usual rhythm after each sweep.
 - **Volume** appears as a rounded bar at the bottom center and fades away.
 - **Startup and game launch** show a white PS logo on black. CleanBootGo handles the silent game intro.
 
@@ -28,6 +29,7 @@ PSP Go running 6.61 ARK-4 with CXMB. Install ARK-4 and CXMB separately. Use the 
 
 4. Eject the drive and leave USB mode. In ARK's Custom Firmware Settings, set **Skip Sony Logos** to **Off**. Disable any competing boot replacement. Press **SELECT** and choose **Restart VSH**.
 5. Open **Settings > Theme Settings > Theme**. Select the black thumbnail with the white PS logo and CLEAN PSP lettering, then choose **Apply**.
+6. For the interactive wave, select **Settings > Theme Settings > Background > Original**. Keep **Clean PSP** selected under **Theme**. Classic and wallpaper backgrounds stay unchanged.
 
 Already using CleanBootGo 1.1 with the working logo? Download just the CTF, rename it to `Clean PSP.ctf` and copy it to `ef0:/PSP/THEME/`. Apply it as in step 5. You can keep your current plugin entry.
 
