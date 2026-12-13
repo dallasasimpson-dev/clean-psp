@@ -1,13 +1,13 @@
 # Clean PSP
 
-A minimal XMB theme for the **PSP Go**, designed by Dallas Simpson. Slide the screen open and the color fills the display. As the menu settles into place, the space above the wave fades to black.
+A minimal XMB theme for the **PSP**, designed by Dallas Simpson. Slide the screen open and the color fills the display. As the menu settles into place, the space above the wave fades to black.
 
 **[Download Clean PSP (ZIP)](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.zip)** · [Theme only (CTF)](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.ctf)
 
 Start with the ZIP. It includes the theme, CleanBootGo 1.1, both game launch files, installation instructions and a note from Dallas. The smaller CTF download is for people who already have CleanBootGo set up.
 
 **Requirements**  
-PSP Go running 6.61 ARK-4 with CXMB. Install ARK-4 and CXMB separately. Use the internal System Storage drive (`ef0:/`).
+PSP running 6.61 ARK-4 with CXMB. Install ARK-4 and CXMB separately. Use the internal System Storage drive (`ef0:/`).
 
 ## Focus Mode
 
@@ -55,8 +55,8 @@ To restore the standard interface, apply **Original** or your previous theme. Di
 
 ## About Clean PSP
 
-> My name is Dallas Simpson, and I made Clean PSP because I love the PSP Go.
+> My name is Dallas Simpson, and I made Clean PSP because I love the PSP.
 >
-> Every time I slide mine open, I'm reminded of how far ahead of its time that little device was. I started wondering what the interface would look and feel like if Sony released the Go today.
+> Every time I use mine, I'm reminded of how far ahead of its time that little device was. I started wondering what the interface would look and feel like if Sony released the Go today.
 
 An independent fan project. [Release and file checksums](https://github.com/dallasasimpson-dev/clean-psp/releases/latest)
