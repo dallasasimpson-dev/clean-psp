@@ -1,6 +1,137 @@
 CLEAN PSP
-PSP Go  /  CleanBootGo 1.1
-Installation instructions follow this note.
+For all PSP models | 6.61 ARK-4 with CXMB
+PSP-1000, PSP-2000, PSP-3000, PSP Go and PSP Street (E1000)
+
+
+INSTALL OR UPDATE THE THEME
+---------------------------
+
+The same CTF works across the PSP family. Install ARK-4 and enable CXMB
+for VSH (the XMB home menu) first. See GETTING CXMB below for help.
+Focus Mode is built into the theme. CleanBootGo is optional and only
+for the PSP Go.
+
+1. If Clean PSP is active, switch to Original first. Back up the old
+   theme and any files you plan to replace. Connect your PSP by USB.
+
+2. Extract the ZIP and use the folder for your model. Copy just the CTF
+   from the PSP/THEME folder inside it. Leave the Copy_to_* folder on
+   your computer. Create PSP/THEME on the device if needed.
+
+   PSP-1000, PSP-2000, PSP-3000 and PSP Street (Memory Stick)
+   From   Copy_to_ms0/PSP/THEME/Clean PSP.ctf
+   To     ms0:/PSP/THEME/Clean PSP.ctf
+
+   PSP Go (internal System Storage)
+   From   Copy_to_ef0/PSP/THEME/Clean PSP.ctf
+   To     ef0:/PSP/THEME/Clean PSP.ctf
+
+   If you downloaded the standalone Clean-PSP.ctf, rename it to
+   Clean PSP.ctf and use the same destination. If you already have a
+   working setup, keep your existing plugins and boot files.
+
+3. Eject the drive and exit USB mode. Open Settings > Theme Settings >
+   Theme. Select the black thumbnail with the white PS logo and CLEAN
+   PSP lettering. Choose Apply and let the XMB reload.
+
+
+FOCUS MODE AND THE WAVE
+-----------------------
+
+Open a category with multiple items, such as Settings. Let the analog
+stick center, push straight down to expand the list and release. Push
+up to collapse the list and release. The selected row stays in place.
+Use the D-pad to browse in either view, including inside submenus.
+
+This update addresses a problem where stick movement could go undetected.
+The fix passed a firmware simulation on 6.61 and still needs confirmation
+on physical hardware.
+
+For the interactive wave, open Settings > Theme Settings > Background
+and choose Original. Keep Clean PSP selected under Theme. On the home
+screen, tap L to sweep left to right or R to sweep back. Focus Mode
+works independently of the background.
+
+
+GETTING CXMB
+------------
+
+If CTF themes already appear and load, skip this section. Install CXMB
+separately. The PSPunk guide has a download and setup photos.
+https://www.pspunk.com/psp-cxmb/
+
+On ARK-4, back up your active PLUGINS.TXT and CXMB configuration.
+Keep existing entries. Use the PLUGINS.TXT that already lists your
+plugins in SEPLUGINS or PSP/SAVEDATA/ARK_01234 on your active drive.
+Use only the matching pair below. If you keep CXMB elsewhere, use
+its actual path. Enable the entry once.
+
+Memory Stick
+   ms0:/SEPLUGINS/cxmb/cxmb.prx
+   vsh, ms0:/SEPLUGINS/cxmb/cxmb.prx, on
+
+PSP Go internal System Storage
+   ef0:/SEPLUGINS/cxmb/cxmb.prx
+   vsh, ef0:/SEPLUGINS/cxmb/cxmb.prx, on
+
+Save, eject and exit USB mode. Press SELECT and choose Restart VSH.
+Return to step 3 of INSTALL OR UPDATE THE THEME.
+
+
+OPTIONAL SILENT GAME INTRO | PSP GO ONLY
+----------------------------------------
+
+Skip this section on the PSP-1000, PSP-2000, PSP-3000 and Street.
+If CleanBootGo 1.1 already works on your Go, keep it as installed.
+
+1. Back up your active PLUGINS.TXT and any files you will replace.
+   Use the three files in Copy_to_ef0. Copy them to System Storage
+   without replacing entire folders.
+
+   ef0:/PSP/CleanBoot/gameboot.pmf
+   ef0:/PSP/CleanBoot/opening_plugin.rco
+   ef0:/SEPLUGINS/CleanBootGo.prx
+
+2. Add this entry once to the active PLUGINS.TXT, or enable it if
+   it already exists. Leave CXMB enabled.
+
+   vsh, ef0:/SEPLUGINS/CleanBootGo.prx, on
+
+3. Eject and exit USB mode. Set Skip Sony Logos to Off in ARK's Custom
+   Firmware Settings. Disable conflicting boot replacements. Press
+   SELECT, choose Restart VSH and launch a game from the XMB to check
+   the white PS logo on black.
+
+
+TROUBLESHOOTING
+---------------
+
+Theme missing? Check the CTF location, enable CXMB for VSH and restart
+VSH. Select Clean PSP again under Settings > Theme Settings > Theme.
+
+Stick does nothing? Check that Disable Analog Stick is off in ARK
+and HOLD is released. Restart VSH and try the Settings list again.
+If the problem persists, report your model, firmware, CXMB version
+and active VSH plugins at https://github.com/dallasasimpson-dev/clean-psp/issues
+
+Stock game intro on the Go? Check the plugin entry and Skip Sony Logos.
+After exiting the game, check ef0:/PSP/CleanBoot/launch-status.txt or
+ef0:/SEPLUGINS/CleanBootGo-status.txt. For a size or header mismatch,
+copy both files from Copy_to_ef0/PSP/CleanBoot and restart VSH.
+
+
+GOING BACK
+----------
+
+Apply Original or your previous theme. If you installed CleanBootGo on
+your Go, disable it in ARK's Plugins Manager and restart VSH before
+removing its files. Restore any earlier files or settings you backed
+up. Leave shared folders and other plugins in place.
+
+ARK guides
+https://github.com/PSP-Archive/ARK-4/wiki/Recommended-Plugins#cxmb
+https://github.com/PSP-Archive/ARK-4/wiki/Plugins
+https://github.com/PSP-Archive/ARK-4/wiki/Custom-Firmware-Settings
 
 
 A NOTE FROM DALLAS
@@ -42,147 +173,3 @@ I hope you're blessed in this life and the next.
 Enjoy.
 
 Dallas Simpson
-
-
-FOCUS MODE
-----------
-
-Clean PSP starts in Focus Mode. On the XMB, push the analog stick down
-to reveal the full list. Push it up to return to the selected item.
-Release the stick after either gesture. The view stays open or closed
-while you browse with the D-pad.
-
-The surrounding rows fade and slide into place without moving your
-selection. This also works inside submenus. No extra plugin is needed.
-
-
-INSTALLATION
-------------
-
-This release is for a PSP Go running 6.61 ARK-4 with CXMB. ARK-4 and
-CXMB are separate prerequisites. The ZIP includes the theme, CleanBootGo
-1.1 and both files it needs for the silent PS logo when a game starts.
-
-Already using CleanBootGo 1.1 with the working black PS logo? Copy only
-Clean PSP.ctf into ef0:/PSP/THEME/ and follow step 4. Keep
-your existing plugin enabled. No second entry is needed.
-
-
-1. Connect your Go
-
-   Extract the ZIP on your computer. Connect the Go by USB and open
-   System Storage. This is the internal drive, called ef0:/ on the PSP.
-   The Memory Stick (ms0:/) is a different drive.
-
-   Back up your existing PLUGINS.TXT, SEPLUGINS/cxmb/conf.txt and any
-   files you're about to replace. Keep your other themes and plugins.
-
-
-2. Copy the files
-
-   Open Copy_to_ef0. Merge the PSP and SEPLUGINS folders inside it
-   into the top level of System Storage. Keep the files already in those
-   folders. If your computer offers only "Replace" for a whole folder,
-   open the folders and copy the individual files instead.
-
-   Check that you have these four paths on the Go.
-
-   ef0:/PSP/THEME/Clean PSP.ctf
-   ef0:/PSP/CleanBoot/gameboot.pmf
-   ef0:/PSP/CleanBoot/opening_plugin.rco
-   ef0:/SEPLUGINS/CleanBootGo.prx
-
-   Keep both files in PSP/CleanBoot together. CleanBootGo checks their
-   sizes. Extracting replacements from the theme can break that check.
-
-
-3. Enable CleanBootGo in ARK
-
-   Open your active PLUGINS.TXT in a plain text editor. ARK normally
-   reads it from one of these locations.
-
-   ef0:/SEPLUGINS/PLUGINS.TXT
-   ef0:/PSP/SAVEDATA/ARK_01234/PLUGINS.TXT
-
-   Use the file that already lists your plugins. If neither exists,
-   create PLUGINS.TXT in ef0:/SEPLUGINS/. Add this line once, or turn
-   the existing CleanBootGo entry on.
-
-   vsh, ef0:/SEPLUGINS/CleanBootGo.prx, on
-
-   Leave your other entries intact. CXMB and CleanBootGo both run in
-   VSH (the XMB home menu). If CXMB already loads CTF themes, its
-   setup is complete. Otherwise see "Getting CXMB" below.
-
-   Save the file, eject the drive and exit USB mode. In ARK's Custom
-   Firmware Settings, set Skip Sony Logos to Off. If ZeroVSH Patcher
-   also replaces your boot files, disable it for this setup.
-
-   On the XMB, press SELECT and choose Restart VSH.
-
-
-4. Apply Clean PSP
-
-   Go to Settings > Theme Settings > Theme. Choose the black preview
-   with the white PS logo and CLEAN PSP lettering, then select Apply.
-   Allow the menu to reload.
-
-   On the XMB, push the analog stick down to show the list, then up
-   to return to Focus Mode. Your selection should stay in place.
-
-   To try the interactive wave, open Settings > Theme Settings >
-   Background and choose Original. Keep Clean PSP selected under Theme.
-   On the home screen, tap L to send the wave from left to right or R
-   to send it back. Classic and wallpaper backgrounds stay unchanged.
-
-   Check startup by restarting VSH with ARK active. Then launch a game
-   from the normal XMB Game menu. Both should show the white PS logo
-   on black. At startup the wave fades in behind it.
-
-
-IF SOMETHING LOOKS OFF
-----------------------
-
-Theme missing? Check the CTF path in step 2 and make sure CXMB is on
-for VSH. The Copy_to_ef0 folder itself stays on your computer.
-
-Stock game intro? Check Skip Sony Logos, confirm CleanBootGo is enabled
-once for VSH and launch a game from the XMB. After you exit the game,
-look for the plugin's status report on internal storage.
-
-   ef0:/PSP/CleanBoot/launch-status.txt
-
-If that file is missing, check the backup location.
-
-   ef0:/SEPLUGINS/CleanBootGo-status.txt
-
-If the report mentions a size or header mismatch, copy both files from
-Copy_to_ef0/PSP/CleanBoot again, then restart VSH.
-
-
-GOING BACK
-----------
-
-Apply your previous theme or Original. CleanBootGo stays active when
-you switch themes, so turn it off in ARK's Plugins Manager to restore
-the normal game intro. Restart VSH before removing the four files in
-step 2. Restore any earlier files or settings you backed up. Leave
-shared folders, CXMB and your other plugins in place.
-
-
-GETTING CXMB
-------------
-
-If you need CXMB, the PSPunk guide has a download and setup photos.
-https://www.pspunk.com/psp-cxmb/
-
-For the manual setup in step 3, put the plugin on internal storage at
-ef0:/SEPLUGINS/cxmb/cxmb.prx and add this line once to the same
-PLUGINS.TXT as CleanBootGo.
-
-   vsh, ef0:/SEPLUGINS/cxmb/cxmb.prx, on
-
-ARK guides
-https://github.com/PSP-Archive/ARK-4/wiki/Recommended-Plugins#cxmb
-https://github.com/PSP-Archive/ARK-4/wiki/Plugins
-https://github.com/PSP-Archive/ARK-4/wiki/Custom-Firmware-Settings
