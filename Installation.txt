@@ -43,8 +43,8 @@ stick center, push straight down to expand the list and release. Push
 up to collapse the list and release. The selected row stays in place.
 Use the D-pad to browse in either view, including inside submenus.
 
-Expand Video or Game to see the title of each visible item, just like
-in Music. The selected title stays bright while the others dim. Collapse
+Expand Photo, Music, Video or Game to see the title of each visible
+item. The selected title stays bright while the others dim. Collapse
 the list to show only your selection.
 
 Tap the music note button to see the active EQ preset. Hold it to mute

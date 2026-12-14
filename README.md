@@ -8,7 +8,7 @@ A minimal XMB theme for **all PSP models** by Dallas Simpson. One theme file cov
 
 Push the **analog stick down** to expand the list. Let it return to center, then push **up** to collapse the list to the selected item. Your selection stays put as the other rows fade and slide into place. Use the D-pad to browse in either view, including inside submenus.
 
-Expand **Video** or **Game** to see the title of every visible item, just like in **Music**. The selected title stays bright while the others dim. Collapse the list to show only your selection.
+Expand **Photo**, **Music**, **Video** or **Game** to see the title of each visible item. The selected title stays bright while the others dim. Collapse the list to show only your selection.
 
 ## Installation
 
