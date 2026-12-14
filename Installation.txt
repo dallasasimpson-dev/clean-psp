@@ -35,17 +35,20 @@ for the PSP Go.
    PSP lettering. Choose Apply and let the XMB reload.
 
 
-FOCUS MODE AND THE WAVE
------------------------
+FOCUS MODE, SOUND AND THE WAVE
+------------------------------
 
 Open a category with multiple items, such as Settings. Let the analog
 stick center, push straight down to expand the list and release. Push
 up to collapse the list and release. The selected row stays in place.
 Use the D-pad to browse in either view, including inside submenus.
 
-This update addresses a problem where stick movement could go undetected.
-The fix passed a firmware simulation on 6.61 and still needs confirmation
-on physical hardware.
+Expand Video or Game to see the title of each visible item, just like
+in Music. The selected title stays bright while the others dim. Collapse
+the list to show only your selection.
+
+Tap the music note button to see the active EQ preset. Hold it to mute
+or restore sound. A rounded indicator briefly shows the current setting.
 
 For the interactive wave, open Settings > Theme Settings > Background
 and choose Original. Keep Clean PSP selected under Theme. On the home

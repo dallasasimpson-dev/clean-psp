@@ -8,7 +8,7 @@ A minimal XMB theme for **all PSP models** by Dallas Simpson. One theme file cov
 
 Push the **analog stick down** to expand the list. Let it return to center, then push **up** to collapse the list to the selected item. Your selection stays put as the other rows fade and slide into place. Use the D-pad to browse in either view, including inside submenus.
 
-**Analog fix.** This update addresses reports that the stick did nothing on some PSPs. The theme now enables analog input through the XMB's own controller interface. Both directions passed a 6.61 firmware simulation. The fix still needs confirmation on physical hardware.
+Expand **Video** or **Game** to see the title of every visible item, just like in **Music**. The selected title stays bright while the others dim. Collapse the list to show only your selection.
 
 ## Installation
 
@@ -28,6 +28,7 @@ Install ARK-4 and enable CXMB for the XMB (VSH) first. The [full guide](Installa
 
 - **Interactive wave.** Choose **Settings > Theme Settings > Background > Original**. Tap **L** to sweep left to right or **R** to sweep back. The wave returns to its normal rhythm. Focus Mode works independently of this setting.
 - **Theme colors.** The wave follows your chosen color while the area above it stays black.
+- **Music note button.** Tap to see the active EQ preset. Hold to mute or restore sound. A rounded indicator briefly shows the current setting.
 - **Volume.** A rounded bar appears at the bottom center and fades away.
 
 ## PSP Go extras
