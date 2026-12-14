@@ -4,6 +4,12 @@ A minimal XMB theme for **all PSP models** by Dallas Simpson. One theme file cov
 
 **[Download the theme (CTF)](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.ctf)** · [Full ZIP with guide and optional Go extras](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.zip)
 
+## Clean Wave and 3D Wave
+
+Clean PSP starts with a **green Clean Wave** each time you apply the theme. On the home screen, tap **L** to send the wave from left to right or **R** to send it back. It settles into its normal rhythm on its own.
+
+Open **Settings > Theme Settings > Background** to switch between **Clean Wave** and **3D Wave**. These are the new English names for **Original** and **Classic**, respectively. Change the color under **Theme Settings > Color**. The area above Clean Wave stays black.
+
 ## Focus Mode
 
 Push the **analog stick down** to expand the list. Let it return to center, then push **up** to collapse the list to the selected item. Your selection stays put as the other rows fade and slide into place. Use the D-pad to browse in either view, including inside submenus.
@@ -19,25 +25,25 @@ Install ARK-4 and enable CXMB for the XMB (VSH) first. The [full guide](Installa
 | 1000, 2000, 3000 or Street | `ms0:/PSP/THEME/Clean PSP.ctf` on the Memory Stick | `Copy_to_ms0` |
 | Go | `ef0:/PSP/THEME/Clean PSP.ctf` on System Storage | `Copy_to_ef0` |
 
-1. Back up the old theme and switch to **Original** if Clean PSP is active.
+1. Back up the old theme. If Clean PSP is active, switch to **Settings > Theme Settings > Theme > Original** before replacing the file.
 2. Copy the downloaded CTF to the location above. Use the filename `Clean PSP.ctf`. If you downloaded the ZIP, use the CTF in the matching folder. **Updating?** Only the CTF has changed. Keep your existing plugins.
 3. Eject the drive, exit USB mode and open **Settings > Theme Settings > Theme**. Select the black Clean PSP thumbnail and choose **Apply**.
 4. Open **Settings**, let the analog stick center and push it straight down. If the list stays collapsed, check that ARK's **Disable Analog Stick** is off and restart VSH.
 
-## Features
+## Sound controls
 
-- **Interactive wave.** Choose **Settings > Theme Settings > Background > Original**. Tap **L** to sweep left to right or **R** to sweep back. The wave returns to its normal rhythm. Focus Mode works independently of this setting.
-- **Theme colors.** The wave follows your chosen color while the area above it stays black.
 - **Music note button.** Tap to see the active EQ preset. Hold to mute or restore sound. A rounded indicator briefly shows the current setting.
 - **Volume.** A rounded bar appears at the bottom center and fades away.
 
 ## PSP Go extras
 
-The slider animation follows your theme color. For a silent PS logo when launching games on a **PSP Go**, the ZIP includes the optional **CleanBootGo 1.1** plugin and its two files. Follow the [Go instructions](Installation.txt) to set it up. All models can use Focus Mode with just the theme and CXMB.
+The slider animation follows your theme color. When you slide the screen closed in Focus Mode, hidden icons stay hidden throughout the transition.
+
+For a silent PS logo when launching games on a **PSP Go**, the ZIP includes the optional **CleanBootGo 1.1** plugin and its two files. Follow the [Go instructions](Installation.txt) to set it up. All models can use Focus Mode with just the theme and CXMB.
 
 ## Going back
 
-Apply **Original** or your previous theme. If you installed CleanBootGo, disable it separately in ARK's Plugins Manager and restart VSH to restore the standard game intro.
+Under **Settings > Theme Settings > Theme**, apply **Original** or your previous theme. If you installed CleanBootGo, disable it separately in ARK's Plugins Manager and restart VSH to restore the standard game intro.
 
 ## About Clean PSP
 

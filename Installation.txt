@@ -11,8 +11,9 @@ for VSH (the XMB home menu) first. See GETTING CXMB below for help.
 Focus Mode is built into the theme. CleanBootGo is optional and only
 for the PSP Go.
 
-1. If Clean PSP is active, switch to Original first. Back up the old
-   theme and any files you plan to replace. Connect your PSP by USB.
+1. If Clean PSP is active, switch to Settings > Theme Settings > Theme
+   > Original first. Back up the old theme and any files you plan to
+   replace. Connect your PSP by USB.
 
 2. Extract the ZIP and use the folder for your model. Copy just the CTF
    from the PSP/THEME folder inside it. Leave the Copy_to_* folder on
@@ -35,8 +36,25 @@ for the PSP Go.
    PSP lettering. Choose Apply and let the XMB reload.
 
 
-FOCUS MODE, SOUND AND THE WAVE
-------------------------------
+CLEAN WAVE AND 3D WAVE
+----------------------
+
+Each time you apply Clean PSP, it starts with a green Clean Wave.
+On the home screen, tap L to sweep left to right or R to sweep back.
+The wave returns to its normal rhythm on its own.
+
+Open Settings > Theme Settings > Background to switch waves. In the
+English Background menu, Original is now Clean Wave and Classic is now
+3D Wave. Other languages keep their usual names. To change the color,
+open Settings > Theme Settings > Color.
+
+If you prefer a different color, 3D Wave or your own wallpaper, select
+it again after applying this update. Leave Clean PSP selected under
+Theme. Focus Mode works with either wave.
+
+
+FOCUS MODE AND SOUND
+--------------------
 
 Open a category with multiple items, such as Settings. Let the analog
 stick center, push straight down to expand the list and release. Push
@@ -50,10 +68,8 @@ the list to show only your selection.
 Tap the music note button to see the active EQ preset. Hold it to mute
 or restore sound. A rounded indicator briefly shows the current setting.
 
-For the interactive wave, open Settings > Theme Settings > Background
-and choose Original. Keep Clean PSP selected under Theme. On the home
-screen, tap L to sweep left to right or R to sweep back. Focus Mode
-works independently of the background.
+On PSP Go, hidden icons stay hidden as you slide the screen closed
+in Focus Mode.
 
 
 GETTING CXMB
@@ -126,10 +142,11 @@ copy both files from Copy_to_ef0/PSP/CleanBoot and restart VSH.
 GOING BACK
 ----------
 
-Apply Original or your previous theme. If you installed CleanBootGo on
-your Go, disable it in ARK's Plugins Manager and restart VSH before
-removing its files. Restore any earlier files or settings you backed
-up. Leave shared folders and other plugins in place.
+Open Settings > Theme Settings > Theme and apply Original or your
+previous theme. If you installed CleanBootGo on your Go, disable it
+in ARK's Plugins Manager and restart VSH before removing its files.
+Restore any earlier files or settings you backed up. Leave shared
+folders and other plugins in place.
 
 ARK guides
 https://github.com/PSP-Archive/ARK-4/wiki/Recommended-Plugins#cxmb
