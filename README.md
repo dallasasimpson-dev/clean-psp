@@ -8,6 +8,10 @@ https://github.com/user-attachments/assets/8dfdeae0-6a7f-45d9-b9fb-255eb4836dc7
 
 [Watch the 36-second preview](https://github.com/user-attachments/assets/8dfdeae0-6a7f-45d9-b9fb-255eb4836dc7) · Rendered consoles with animations recreated from the theme.
 
+## Support Clean PSP
+
+Clean PSP is free. If you’re enjoying the theme and want to support my work, you can [leave a tip on Ko-fi](https://ko-fi.com/cleanpsp). Thanks for showing love!
+
 ## Download Clean PSP
 
 **[Download the theme (CTF)](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.ctf)** · [Full ZIP with guide and optional Go extras](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.zip)
@@ -85,7 +89,3 @@ Select **3D Wave** before switching themes. Under **Settings > Theme Settings > 
 > Every time I use mine, I'm reminded of how far ahead of its time that little device was. I started wondering what the interface would look and feel like if Sony released the Go today.
 
 An independent fan project. [Release and file checksums](https://github.com/dallasasimpson-dev/clean-psp/releases/latest)
-
-## Support Clean PSP
-
-Clean PSP is free. If you’re enjoying the theme and want to support my work, you can [leave a tip on Ko-fi](https://ko-fi.com/cleanpsp). Thanks for showing love!
