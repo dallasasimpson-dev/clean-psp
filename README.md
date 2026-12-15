@@ -12,13 +12,28 @@ https://github.com/user-attachments/assets/8dfdeae0-6a7f-45d9-b9fb-255eb4836dc7
 
 **[Download the theme (CTF)](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.ctf)** · [Full ZIP with guide and optional Go extras](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.zip)
 
-[Release notes and checksums](https://github.com/dallasasimpson-dev/clean-psp/releases/tag/clean-psp-particle-field-beta) · [Previous two-wave release](https://github.com/dallasasimpson-dev/clean-psp/releases/tag/clean-psp-green-wave)
+[Release notes and checksums](https://github.com/dallasasimpson-dev/clean-psp/releases/latest) · [Earlier releases](https://github.com/dallasasimpson-dev/clean-psp/releases)
 
 Choose **Clean Wave**, **3D Wave**, **Lava Lamp** or **Particle Field** under **Settings > Theme Settings > Background**. Use **Color** to tint them. Lava Lamp adds slow, flowing shapes. Particle Field sends ripples through 2,048 dots and takes the place of the Premium background.
 
-**Compatibility**
+## Adaptive Scroll
 
-Initial Settings and USB checks passed on a PSP Go. This build still needs testing on PSP-1000, 2000, 3000 and Street (E1000).
+Tap **left or right on the D-pad** to move one category immediately. Hold a direction and once scrolling repeats, only the category icons remain. Release to fade in the final list. Rapid taps work too. Press up or down to browse the list immediately. Adaptive Scroll is automatic.
+
+Use the downloads above for this release. The Labels II file in the repository is an earlier build.
+
+## Analog controls
+
+Use the analog stick to control menu labels and list size independently. Let it return to center when switching axes. Use the D-pad to browse.
+
+| Push the stick | What happens |
+| --- | --- |
+| **Left** | Menu labels slide left and fade out, including the storage name and free space. |
+| **Right** | Labels slide back in, including both storage lines. |
+| **Down** | Expand the list. Every visible row in Extras keeps its label when text is on. |
+| **Up** | Focus Mode collapses the list to the selected item. |
+
+Folder names, including **Game Categories Lite** folders, remain readable. Hiding menu labels leaves your game titles, music, video and photo information visible. Labels start visible when the XMB reloads.
 
 ## Clean Wave and 3D Wave
 
@@ -26,25 +41,19 @@ Clean PSP starts with a **green Clean Wave** each time you apply the theme. On t
 
 Open **Settings > Theme Settings > Background** to switch between **Clean Wave** and **3D Wave**. These are the new English names for **Original** and **Classic**, respectively. Change the color under **Theme Settings > Color**. The area above Clean Wave stays black.
 
-## Focus Mode
-
-Push the **analog stick down** to expand the list. Let it return to center, then push **up** to collapse the list to the selected item. Your selection stays put as the other rows fade and slide into place. Use the D-pad to browse in either view, including inside submenus.
-
-Expand **Photo**, **Music**, **Video** or **Game** to see the title of each visible item. The selected title stays bright while the others dim. Collapse the list to show only your selection.
-
 ## Installation
 
 Install ARK-4 and enable CXMB for the XMB (VSH) first. The [full guide](Installation.txt) includes CXMB setup, troubleshooting and a note from Dallas.
 
 | Your PSP | Copy the theme here | Folder in the ZIP |
 | --- | --- | --- |
-| 1000, 2000, 3000 or Street | `ms0:/PSP/THEME/Clean PSP.ctf` on the Memory Stick | `Copy_to_ms0` |
-| Go | `ef0:/PSP/THEME/Clean PSP.ctf` on System Storage | `Copy_to_ef0` |
+| 1000, 2000, 3000 or Street | `ms0:/PSP/THEME/Clean-PSP.ctf` on the Memory Stick | `Copy_to_ms0` |
+| Go | `ef0:/PSP/THEME/Clean-PSP.ctf` on System Storage | `Copy_to_ef0` |
 
 1. Back up the old theme. If Clean PSP is active, switch to **Settings > Theme Settings > Theme > Original** before replacing the file.
-2. Copy the downloaded CTF to the location above. Use the filename `Clean PSP.ctf`. If you downloaded the ZIP, use the CTF in the matching folder. **Updating?** Only the CTF has changed. Keep your existing plugins.
+2. Copy the downloaded CTF to the location above. If you downloaded the ZIP, use the CTF in the matching folder. **Updating?** Only the CTF has changed. Keep your existing plugins.
 3. Eject the drive, exit USB mode and open **Settings > Theme Settings > Theme**. Select the black Clean PSP thumbnail and choose **Apply**.
-4. Open **Settings**, let the analog stick center and push it straight down. If the list stays collapsed, check that ARK's **Disable Analog Stick** is off and restart VSH.
+4. Check **Theme Settings** and **USB Connection**. In Settings, let the analog stick center and push it straight down. If the list stays collapsed, check that ARK's **Disable Analog Stick** is off and restart VSH.
 
 ### If Settings or USB stops working on ARK-4
 
@@ -67,7 +76,7 @@ For a silent PS logo when launching games on a **PSP Go**, the ZIP includes the 
 
 ## Going back
 
-Under **Settings > Theme Settings > Theme**, apply **Original** or your previous theme. If you installed CleanBootGo, disable it separately in ARK's Plugins Manager and restart VSH to restore the standard game intro.
+Select **3D Wave** before switching themes. Under **Settings > Theme Settings > Theme**, apply **Original** or your previous theme. If you installed CleanBootGo, disable it separately in ARK's Plugins Manager and restart VSH to restore the standard game intro.
 
 ## About Clean PSP
 
