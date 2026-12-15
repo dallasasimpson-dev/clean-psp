@@ -1,24 +1,18 @@
 # Clean PSP
 
-A minimal XMB theme for **all PSP models** by Dallas Simpson. One theme file covers the **PSP-1000, PSP-2000, PSP-3000, PSP Go and PSP Street (E1000)** running 6.61 ARK-4 with CXMB.
+A minimal XMB theme by Dallas Simpson for PSP systems running 6.61 ARK-4 with CXMB.
 
-## Public beta · Lava Lamp and Particle Field
-
-**[Get the beta and installation guide](https://github.com/dallasasimpson-dev/clean-psp/releases/tag/clean-psp-particle-field-beta)**
-
-Choose from four animations under **Settings > Theme Settings > Background**. Use **Color** to tint them. The beta uses the optional Premium slot for Particle Field. Settings and USB passed the initial check on a PSP Go. Other models still need testing.
-
-### If Settings or USB stops working on ARK-4
-
-1. Turn the PSP fully off. **Hold START while powering on** until the home menu appears. This skips plugins, including CXMB, for that boot.
-2. Connect to your computer by USB. Open **Settings > USB Connection** if needed.
-3. Move the beta file (`Clean-PSP-Beta.ctf`) out of `PSP/THEME` and onto your computer. Safely eject the drive and exit USB mode.
-4. Select **Settings > Theme Settings > Theme > Original** and apply it.
-5. Reboot normally without holding START. Check Settings and USB again. If the issue persists, leave the beta off and [report it](https://github.com/dallasasimpson-dev/clean-psp/issues).
-
-## Stable release · Clean Wave and 3D Wave
+## Download Clean PSP
 
 **[Download the theme (CTF)](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.ctf)** · [Full ZIP with guide and optional Go extras](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.zip)
+
+[Release notes and checksums](https://github.com/dallasasimpson-dev/clean-psp/releases/tag/clean-psp-particle-field-beta) · [Previous two-wave release](https://github.com/dallasasimpson-dev/clean-psp/releases/tag/clean-psp-green-wave)
+
+Choose **Clean Wave**, **3D Wave**, **Lava Lamp** or **Particle Field** under **Settings > Theme Settings > Background**. Use **Color** to tint them. Lava Lamp adds slow, flowing shapes. Particle Field sends ripples through 2,048 dots and takes the place of the Premium background.
+
+**Compatibility**
+
+Initial Settings and USB checks passed on a PSP Go. This build still needs testing on PSP-1000, 2000, 3000 and Street (E1000).
 
 ## Clean Wave and 3D Wave
 
@@ -46,6 +40,14 @@ Install ARK-4 and enable CXMB for the XMB (VSH) first. The [full guide](Installa
 3. Eject the drive, exit USB mode and open **Settings > Theme Settings > Theme**. Select the black Clean PSP thumbnail and choose **Apply**.
 4. Open **Settings**, let the analog stick center and push it straight down. If the list stays collapsed, check that ARK's **Disable Analog Stick** is off and restart VSH.
 
+### If Settings or USB stops working on ARK-4
+
+1. Turn the PSP fully off. **Hold START while powering on** until the home menu appears. This skips plugins, including CXMB, for that boot.
+2. Connect to your computer by USB. Open **Settings > USB Connection** if needed.
+3. Move the installed Clean PSP CTF out of `PSP/THEME` and onto your computer. Safely eject the drive and exit USB mode.
+4. Select **Settings > Theme Settings > Theme > Original** and apply it.
+5. Reboot normally without holding START. Check Settings and USB again. If the issue persists, leave the theme off and [report it](https://github.com/dallasasimpson-dev/clean-psp/issues).
+
 ## Sound controls
 
 - **Music note button.** Tap to see the active EQ preset. Hold to mute or restore sound. A rounded indicator briefly shows the current setting.
@@ -68,3 +70,7 @@ Under **Settings > Theme Settings > Theme**, apply **Original** or your previous
 > Every time I use mine, I'm reminded of how far ahead of its time that little device was. I started wondering what the interface would look and feel like if Sony released the Go today.
 
 An independent fan project. [Release and file checksums](https://github.com/dallasasimpson-dev/clean-psp/releases/latest)
+
+## Support Clean PSP
+
+Clean PSP is free. If you’re enjoying the theme and want to support my work, you can [leave a tip on Ko-fi](https://ko-fi.com/cleanpsp). Thanks for showing love!
