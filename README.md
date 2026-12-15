@@ -2,6 +2,12 @@
 
 A minimal XMB theme by Dallas Simpson for PSP systems running 6.61 ARK-4 with CXMB.
 
+## See Clean PSP in action
+
+https://github.com/user-attachments/assets/8dfdeae0-6a7f-45d9-b9fb-255eb4836dc7
+
+[Watch the 36-second preview](https://github.com/user-attachments/assets/8dfdeae0-6a7f-45d9-b9fb-255eb4836dc7) · Rendered consoles with animations recreated from the theme.
+
 ## Download Clean PSP
 
 **[Download the theme (CTF)](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.ctf)** · [Full ZIP with guide and optional Go extras](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.zip)
