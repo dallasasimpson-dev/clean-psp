@@ -2,6 +2,22 @@
 
 A minimal XMB theme for **all PSP models** by Dallas Simpson. One theme file covers the **PSP-1000, PSP-2000, PSP-3000, PSP Go and PSP Street (E1000)** running 6.61 ARK-4 with CXMB.
 
+## Public beta · Lava Lamp and Particle Field
+
+**[Get the beta and installation guide](https://github.com/dallasasimpson-dev/clean-psp/releases/tag/clean-psp-particle-field-beta)**
+
+Choose from four animations under **Settings > Theme Settings > Background**. Use **Color** to tint them. The beta uses the optional Premium slot for Particle Field. Settings and USB passed the initial check on a PSP Go. Other models still need testing.
+
+### If Settings or USB stops working on ARK-4
+
+1. Turn the PSP fully off. **Hold START while powering on** until the home menu appears. This skips plugins, including CXMB, for that boot.
+2. Connect to your computer by USB. Open **Settings > USB Connection** if needed.
+3. Move the beta file (`Clean-PSP-Beta.ctf`) out of `PSP/THEME` and onto your computer. Safely eject the drive and exit USB mode.
+4. Select **Settings > Theme Settings > Theme > Original** and apply it.
+5. Reboot normally without holding START. Check Settings and USB again. If the issue persists, leave the beta off and [report it](https://github.com/dallasasimpson-dev/clean-psp/issues).
+
+## Stable release · Clean Wave and 3D Wave
+
 **[Download the theme (CTF)](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.ctf)** · [Full ZIP with guide and optional Go extras](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.zip)
 
 ## Clean Wave and 3D Wave
