@@ -1,234 +1,176 @@
-CLEAN PSP  |  ADAPTIVE SCROLL
-6.61 ARK-4 with CXMB
+CLEAN PSP 6.3
+A free XMB theme and on-device editor by Dallas Simpson
+PSP 6.61 ARK-4 with CXMB
 
-Use the same theme file on PSP-1000, 2000, 3000, Street and Go.
-The optional CleanBootGo files are for the PSP Go only.
-Keep a backup of your working theme before updating.
+First install? Start at 1. Already using Clean PSP? Start at 2.
+If Settings or USB will not open, go to 6 for ARK-4 recovery.
 
-RECOVERY IF SETTINGS OR USB STOPS WORKING (ARK-4)
--------------------------------------------------
+1. INSTALL THE THEME AND EDITOR
 
-1. Fully power off your PSP. Hold START while powering it back on.
-   Keep holding START until the home menu appears. This temporarily
-   skips plugins, including CXMB, for this boot.
-2. Connect the PSP to a computer by USB. Open Settings > USB Connection
-   if needed. Use the drive where you installed the theme.
-3. Move only Clean-PSP.ctf out of PSP/THEME and onto your computer.
-   If you renamed it, use that name. Safely eject and exit USB mode.
-4. Open Settings > Theme Settings > Theme. Select Original and apply it.
-5. Reboot normally without holding START. Check Settings and USB again.
+Enable CXMB for the home menu (VSH) before applying the theme. If CTF
+themes already work on your PSP, keep your current plugin setup.
+Otherwise, see 5. Keep at least 16 MB free for edits and backups.
 
-This should restore the default interface if the theme caused the
-problem. If it persists, leave the theme off and report your model,
-firmware and CXMB version at https://github.com/dallasasimpson-dev/clean-psp/issues
+Extract Clean-PSP.zip on your computer. Connect your PSP by USB and
+choose the folder that matches the drive you opened.
 
-ARK-4 boot shortcut
-https://github.com/PSP-Archive/ARK-4/blob/main/CHANGELOG.md
+   Copy_to_ms0   Memory Stick (ms0:/)
+   Copy_to_ef0   PSP Go internal System Storage (ef0:/)
 
+Use one folder. Copy the two files below to the same paths on the
+drive. Create missing folders. Leave the Copy_to_* folder itself on
+your computer. The other files in Copy_to_ef0 are optional Go extras.
 
-INSTALL OR UPDATE THE THEME
----------------------------
+   PSP/THEME/Clean-PSP.ctf
+   PSP/GAME/CLEANPSPSETTINGS/EBOOT.PBP
 
-Both folders contain the same CTF. Install ARK-4 and enable CXMB
-for VSH (the XMB home menu) first. See GETTING CXMB below for help.
-Focus Mode is built into the theme. CleanBootGo is optional and only
-for the PSP Go.
+For the theme alone, copy just the CTF. If a file already exists,
+back it up first and check section 2 before replacing it.
 
-1. If Clean PSP is active, switch to Settings > Theme Settings > Theme
-   > Original first. Back up the old theme and any files you plan to
-   replace. Connect your PSP by USB.
+Safely eject, then exit USB mode. Open Settings > Theme Settings >
+Theme and apply Clean PSP. The theme starts in Linear mode. To try
+Carousel or customize the look, open Clean PSP Settings under Game
+on the drive where you installed it.
 
-2. Extract the ZIP and use the folder for your model. Copy just the CTF
-   from the PSP/THEME folder inside it. Leave the Copy_to_* folder on
-   your computer. Create PSP/THEME on the device if needed.
+2. UPDATE WITHOUT LOSING YOUR LOOK
 
-   PSP-1000, PSP-2000, PSP-3000 and PSP Street (Memory Stick)
-   From   Copy_to_ms0/PSP/THEME/Clean-PSP.ctf
-   To     ms0:/PSP/THEME/Clean-PSP.ctf
+Back up your theme and every matching .cps-* file to your computer.
+Keep them together on the PSP. Copy only the new editor to
+PSP/GAME/CLEANPSPSETTINGS/EBOOT.PBP. Replacing your CTF with the
+bundled copy would reset its appearance.
 
-   PSP Go (internal System Storage)
-   From   Copy_to_ef0/PSP/THEME/Clean-PSP.ctf
-   To     ef0:/PSP/THEME/Clean-PSP.ctf
+After disconnecting USB, open Clean PSP Settings under Game. Check
+the drive and filename at the top. Use L or R to switch files. The
+editor cannot tell which theme CXMB is displaying.
 
-   The standalone Clean-PSP.ctf goes in the same location.
-   Keep your existing plugins and boot files. If both themes have the
-   same thumbnail, move the older CTF to your computer as a backup.
+The editor recognizes the Adaptive Scroll release, the original
+Clean PSP Carousel v7 theme and supported Clean PSP Settings saves.
+If your older CTF is missing from the list, switch to Original, move
+that CTF and its backups to your computer and follow section 1.
 
-3. Eject the drive and exit USB mode. Open Settings > Theme Settings >
-   Theme. Select Clean PSP and choose Apply. Once the XMB reloads,
-   check Theme Settings and USB Connection before choosing a background.
+Coming from the experimental Settings V7 app? Back up the associated
+CPS*.bin files too. The extra confirmation lets you remove scene
+layers from the theme while keeping supported colors and icon choices.
+Circle cancels. The editor leaves your photos and scene files alone.
 
+Save once with START, then X, even if you keep the same settings.
+Wait for confirmation. Never power off or remove storage during a
+save. Go to Settings > Theme Settings > Theme, apply Original, then
+reapply the same edited Clean PSP file. Reselect your background or
+accent if needed. Repeat this reload after later edits.
 
-FOUR ANIMATED BACKGROUNDS
--------------------------
+3. MAKE IT YOURS
 
-Open Settings > Theme Settings > Background. Choose Clean Wave, 3D Wave,
-Lava Lamp or Particle Field. Set the tint in Theme Settings > Color.
-These are the English names. Particle Field uses the optional Premium
-slot, so Premium is unavailable as a separate choice in this release.
+Navigation    Linear keeps the horizontal row. Carousel centers the
+              selected category and wraps around at either end.
 
-On Clean Wave, tap L to sweep left to right or R to sweep back.
-Lava Lamp brings slow, flowing shapes to a black background. Particle
-Field sends ripples through 2,048 dots. The dots near the bottom move
-less to give the field depth.
+Icons         Pick a slot and press X. Choose Clean PSP or compatible
+              artwork from a PTF or CTF you can use in PSP/THEME.
+              Square in the artwork picker changes how color applies.
+              Press X to choose. Square on a destination resets it.
 
-ADAPTIVE SCROLL
----------------
+Appearance    Pick Icon Color and Text Color independently. Use Color
+              Override for one section, Icon Exemptions for individual
+              graphics and Effects to switch off shadows or glow.
+              USB messages use Text Color. The loading bar and activity
+              icon use Icon Color and have no shadow.
 
-Tap left or right on the D-pad to move one category immediately.
-Hold either direction to scroll. Once the categories start repeating,
-the items underneath disappear. Release to fade in the final list.
-Quick taps work too. Press up or down to browse the list right away.
-Adaptive Scroll is automatic. You do not need another plugin.
+Add a color   Press Triangle in a palette. L and R switch between hex
+              and sliders. Press X to keep a color. A theme can store
+              up to 28 custom colors.
 
-ANALOG CONTROLS AND SOUND
--------------------------
+Background    Pick a solid color or blend two colors vertically,
+              horizontally or diagonally. Save up to eight gradients.
 
-Use the analog stick in the XMB. Let it return to center when you
-change between horizontal and vertical controls.
+Press START, confirm the file with X and reload as in section 2.
+The editor changes that file in place. The filename and thumbnail
+stay the same.
 
-   Left     Hide menu labels and both lines of storage information.
-   Right    Show labels, the storage name and remaining free space.
-   Down     Expand the list to see all visible rows.
-   Up       Collapse the list to the selected item (Focus Mode).
+On the XMB, open Settings > Theme Settings > Background. Choose Clean
+Wave, 3D Wave, Lava Lamp or Particle Field. Use Theme Settings > Color
+for the animation tint. For a still photo, open an image under Photo,
+choose Set as Wallpaper and select Wallpaper in Background.
 
-The two controls work independently. To see all the labels in Extras,
-push down, let the stick center and push right. The selected item
-stays brighter than the other rows. Use the D-pad to browse.
+4. XMB CONTROLS
 
-Folder names, including Game Categories Lite folders, stay readable
-when labels are hidden. The toggle also leaves game titles, photos,
-music and video information alone. Labels start visible when the
-XMB reloads.
+Tap left or right on the D-pad to change categories. Hold to scroll
+quickly. Passing lists hide until you settle on a category.
 
-Tap the music note button to see the active EQ preset. Hold it to mute
-or restore sound. A rounded indicator briefly shows the current setting.
+Use the analog stick for two independent controls. Let the stick
+return to center before changing directions.
 
-On PSP Go, hidden icons stay hidden as you slide the screen closed
-in Focus Mode.
+   Left     Hide menu labels and storage information
+   Right    Show labels and storage information
+   Up       Focus Mode keeps just the selected item in the list
+   Down     Expand the list
 
+Folder names, media details and game titles remain readable. If the
+stick does nothing, release HOLD and check that Disable Analog Stick
+is off in ARK. Try again in Settings.
 
-GETTING CXMB
-------------
+5. CXMB AND OPTIONAL PSP GO EXTRAS
 
-If CTF themes already appear and load, skip this section. Install CXMB
-separately. The PSPunk guide has a download and setup photos.
+Install CXMB separately if needed. Setup guide and download
 https://www.pspunk.com/psp-cxmb/
 
-On ARK-4, back up your active PLUGINS.TXT and CXMB configuration.
-Keep existing entries. Use the PLUGINS.TXT that already lists your
-plugins in SEPLUGINS or PSP/SAVEDATA/ARK_01234 on your active drive.
-Use only the matching pair below. If you keep CXMB elsewhere, use
-its actual path. Enable the entry once.
+Back up the active PLUGINS.TXT before editing it. Keep your existing
+entries. Use the file that lists your plugins in SEPLUGINS or
+PSP/SAVEDATA/ARK_01234. Enable CXMB once using the path where you
+installed it. Typical entries for Memory Stick and Go internal storage
+are shown below. Pick the one that matches your setup.
 
-Memory Stick
-   ms0:/SEPLUGINS/cxmb/cxmb.prx
    vsh, ms0:/SEPLUGINS/cxmb/cxmb.prx, on
-
-PSP Go internal System Storage
-   ef0:/SEPLUGINS/cxmb/cxmb.prx
    vsh, ef0:/SEPLUGINS/cxmb/cxmb.prx, on
 
-Save, eject and exit USB mode. Press SELECT and choose Restart VSH.
-Return to step 3 of INSTALL OR UPDATE THE THEME.
+Safely eject, exit USB, press SELECT and choose Restart VSH.
 
+Optional silent game intro for PSP Go only
 
-OPTIONAL SILENT GAME INTRO | PSP GO ONLY
-----------------------------------------
-
-Skip this section on the PSP-1000, PSP-2000, PSP-3000 and Street.
-If CleanBootGo 1.1 already works on your Go, keep it as installed.
-
-1. Back up your active PLUGINS.TXT and any files you will replace.
-   Use the three files in Copy_to_ef0. Copy them to System Storage
-   without replacing entire folders.
+Skip this step if CleanBootGo 1.1 already works. The theme, editor
+and Focus Mode work without CleanBootGo. For the silent intro, back
+up any files you plan to replace. Copy these three files from
+Copy_to_ef0 to the matching locations on internal System Storage.
 
    ef0:/PSP/CleanBoot/gameboot.pmf
    ef0:/PSP/CleanBoot/opening_plugin.rco
    ef0:/SEPLUGINS/CleanBootGo.prx
 
-2. Add this entry once to the active PLUGINS.TXT, or enable it if
-   it already exists. Leave CXMB enabled.
+Add this entry once to the active PLUGINS.TXT. Keep CXMB enabled.
 
    vsh, ef0:/SEPLUGINS/CleanBootGo.prx, on
 
-3. Eject and exit USB mode. Set Skip Sony Logos to Off in ARK's Custom
-   Firmware Settings. Disable conflicting boot replacements. Press
-   SELECT, choose Restart VSH and launch a game from the XMB to check
-   the white PS logo on black.
+Eject and exit USB mode. Set Skip Sony Logos to Off in ARK's Custom
+Firmware Settings. Disable conflicting boot replacements. Restart VSH.
+To undo this option, disable CleanBootGo in ARK's Plugins Manager and
+restart VSH before removing its files.
 
+6. RESTORE AND RECOVERY
 
-TROUBLESHOOTING
----------------
+To restore the first backup, check the selected file on the editor's
+main screen, then press Triangle and confirm with X. Reload the theme
+as in section 2. The first backup may be older than your last edit.
 
-Theme missing? Check the CTF location, enable CXMB for VSH and restart
-VSH. Select Clean PSP again under Settings > Theme Settings > Theme.
+   .cps-original   First backup
+   .cps-previous   File immediately before the last change
+   .cps-tmp        Temporary verification file. Never apply this file.
 
-Stick does nothing? Check that Disable Analog Stick is off in ARK
-and HOLD is released. Center the stick and try again in Settings.
-If the problem persists, report your model, firmware, CXMB version
-and active VSH plugins at https://github.com/dallasasimpson-dev/clean-psp/issues
+For manual recovery, apply Original and copy the theme and companion
+files to your computer. Keep the originals safe. Restore a known good
+CTF from your backup under its original name.
 
-Stock game intro on the Go? Check the plugin entry and Skip Sony Logos.
-After exiting the game, check ef0:/PSP/CleanBoot/launch-status.txt or
-ef0:/SEPLUGINS/CleanBootGo-status.txt. For a size or header mismatch,
-copy both files from Copy_to_ef0/PSP/CleanBoot and restart VSH.
+If Settings or USB stops working on ARK-4
 
+   1. Power off fully. Hold START while powering on until the home
+      menu appears. ARK-4 skips plugins for this boot.
+   2. Connect by USB. Move the affected theme and its matching .cps-*
+      files out of PSP/THEME to a folder on your computer.
+   3. Safely eject, exit USB and apply Original under Settings >
+      Theme Settings > Theme.
+   4. Restart normally. Check Settings and USB before trying again.
 
-GOING BACK
-----------
+For help, share your model, firmware, CXMB version and active plugins.
+https://github.com/dallasasimpson-dev/clean-psp/issues
 
-If the menu is accessible, select 3D Wave before switching themes.
-Open Settings > Theme Settings > Theme and apply Original or your
-previous theme. If you installed CleanBootGo on your Go, disable it
-in ARK's Plugins Manager and restart VSH before removing its files.
-Restore any earlier files or settings you backed up. Leave shared
-folders and other plugins in place.
-
-For a blocked menu, see RECOVERY at the top of this file.
-
-ARK guides
-https://github.com/PSP-Archive/ARK-4/wiki/Recommended-Plugins#cxmb
-https://github.com/PSP-Archive/ARK-4/wiki/Plugins
-https://github.com/PSP-Archive/ARK-4/wiki/Custom-Firmware-Settings
-
-
-A NOTE FROM DALLAS
-------------------
-
-My name is Dallas Simpson, and I made Clean PSP because I love the PSP Go.
-
-Every time I slide mine open, I'm reminded of how far ahead of its time
-that little device was. I started wondering what the interface would
-look and feel like if Sony released the Go today.
-
-Clean PSP is my answer to that question. I wanted to keep the character
-of the original XMB while giving it a cleaner, more modern feel. Less
-on the screen, smoother movement, and a little more room for that wave
-to do its thing.
-
-It's funny how much work goes into making something look simple. Some of
-the things you'll barely notice gave me the biggest headaches.
-
-Slide the screen open and watch the color fill the display. See how the
-space above the wave fades to black? For a while, that black would just
-pop in. I couldn't have told you how to fix it in code, but I could tell
-you exactly how I wanted it to feel. With the help of ChatGPT and a
-whole lot of trial and error, I got there.
-
-More than anything, I want you to know you can do this too. We're living
-in a time when you can make shit happen with just about anything that
-involves a computer. You can edit a theme or build your own without
-knowing a lick of code.
-
-A good prompt can be as simple as describing what you see and what you
-want to change. Try it, pay attention to what feels off, and let that
-guide your next question.
-
-Be curious. Be willing to learn. Make dope shit.
-
-I hope you're blessed in this life and the next.
-
-Enjoy.
-
-Dallas Simpson
+Clean PSP is an independent fan project. The theme and editor are free.
+Optional support for Dallas
+https://ko-fi.com/cleanpsp

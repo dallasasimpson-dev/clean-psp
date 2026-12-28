@@ -1,30 +1,43 @@
 # Clean PSP
 
-A minimal XMB theme by Dallas Simpson for PSP systems running 6.61 ARK-4 with CXMB.
+A free XMB theme and on-device editor by Dallas Simpson for PSP systems running **6.61 ARK-4 with CXMB**.
 
-## See Clean PSP in action
+**[Download Clean PSP](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.zip)** · [Update the editor](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/EBOOT.PBP) · [Installation guide](Installation.txt)
 
-https://github.com/user-attachments/assets/8dfdeae0-6a7f-45d9-b9fb-255eb4836dc7
+## Make the XMB yours
 
-[Watch the 36-second preview](https://github.com/user-attachments/assets/8dfdeae0-6a7f-45d9-b9fb-255eb4836dc7) · Rendered consoles with animations recreated from the theme.
+https://github.com/user-attachments/assets/607dcffd-c4b1-4db8-ad50-ff8dd5018da0
+
+[Watch the full HD trailer](https://github.com/dallasasimpson-dev/clean-psp/releases/download/clean-psp-settings-v6.3/Clean-PSP-Trailer.mp4) · 56 seconds. Rendered PSP and XMB with captures from Clean PSP Settings running in emulation.
 
 ## Support Clean PSP
 
 Clean PSP is free. If you’re enjoying the theme and want to support my work, you can [leave a tip on Ko-fi](https://ko-fi.com/cleanpsp). Thanks for showing love!
 
-## Download Clean PSP
+## Clean PSP Settings 6.3
 
-**[Download the theme (CTF)](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.ctf)** · [Full ZIP with guide and optional Go extras](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.zip)
+Open **Clean PSP Settings** under **Game**. The editor changes a supported Clean PSP file in place and keeps a backup. Check the drive and filename before saving.
 
-[Release notes and checksums](https://github.com/dallasasimpson-dev/clean-psp/releases/latest) · [Earlier releases](https://github.com/dallasasimpson-dev/clean-psp/releases)
+| Open | What you can change |
+| --- | --- |
+| Navigation | **Linear** keeps the horizontal layout. **Carousel** brings the selected category to the center and wraps around in either direction. |
+| Icons | Replace individual icons using the built-in collection or compatible PTF and CTF artwork you have permission to use. |
+| Appearance | Choose icon and text colors separately. Override sections, protect individual graphics, and turn off shadow or glow. Press Triangle in a palette to use hex or sliders. Save up to 28 custom colors. |
+| Background | Pick a solid color or blend two colors vertically, horizontally or diagonally. Save up to eight gradients. |
 
-Choose **Clean Wave**, **3D Wave**, **Lava Lamp** or **Particle Field** under **Settings > Theme Settings > Background**. Use **Color** to tint them. Lava Lamp adds slow, flowing shapes. Particle Field sends ripples through 2,048 dots and takes the place of the Premium background.
+Press **START**, then **X**. Wait for the save confirmation. In **Settings > Theme Settings > Theme**, apply **Original**, then reapply the edited Clean PSP theme to refresh its graphics.
+
+USB messages follow Text Color. The loading bar and activity indicator follow Icon Color without shadows. Your thumbnails keep their colors.
+
+## Backgrounds
+
+On the XMB, open **Settings > Theme Settings > Background**. Choose **Clean Wave**, **3D Wave**, **Lava Lamp** or **Particle Field**. Set the animation tint under **Color**. To use a still image, set it as wallpaper under **Photo**, then select **Wallpaper**. The picture stays free of animated overlays.
+
+In Clean Wave, tap **L** to send the wave across the screen or **R** to send it back. It settles into its normal rhythm on its own.
 
 ## Adaptive Scroll
 
-Tap **left or right on the D-pad** to move one category immediately. Hold a direction and once scrolling repeats, only the category icons remain. Release to fade in the final list. Rapid taps work too. Press up or down to browse the list immediately. Adaptive Scroll is automatic.
-
-Use the downloads above for this release. The Labels II file in the repository is an earlier build.
+Tap the D-pad left or right to switch categories. Hold a direction to scroll past categories with the lists hidden. Release to fade in the final list. Press up or down to browse it immediately.
 
 ## Analog controls
 
@@ -39,25 +52,22 @@ Use the analog stick to control menu labels and list size independently. Let it 
 
 Folder names, including **Game Categories Lite** folders, remain readable. Hiding menu labels leaves your game titles, music, video and photo information visible. Labels start visible when the XMB reloads.
 
-## Clean Wave and 3D Wave
-
-Clean PSP starts with a **green Clean Wave** each time you apply the theme. On the home screen, tap **L** to send the wave from left to right or **R** to send it back. It settles into its normal rhythm on its own.
-
-Open **Settings > Theme Settings > Background** to switch between **Clean Wave** and **3D Wave**. These are the new English names for **Original** and **Classic**, respectively. Change the color under **Theme Settings > Color**. The area above Clean Wave stays black.
-
 ## Installation
 
-Install ARK-4 and enable CXMB for the XMB (VSH) first. The [full guide](Installation.txt) includes CXMB setup, troubleshooting and a note from Dallas.
+[Full ZIP](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.zip) · [Theme only](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/Clean-PSP.ctf) · [Editor only](https://github.com/dallasasimpson-dev/clean-psp/releases/latest/download/EBOOT.PBP) · [Editor, source and previews](https://github.com/dallasasimpson-dev/clean-psp/releases/download/clean-psp-settings-v6.3/Clean-PSP-Settings-v6.3.zip) · [All releases](https://github.com/dallasasimpson-dev/clean-psp/releases)
 
-| Your PSP | Copy the theme here | Folder in the ZIP |
+**New here?** Enable CXMB for the XMB first. Extract the full ZIP and open the folder for your storage.
+
+| Storage | Folder in the ZIP | Copy these files to the same paths on your PSP |
 | --- | --- | --- |
-| 1000, 2000, 3000 or Street | `ms0:/PSP/THEME/Clean-PSP.ctf` on the Memory Stick | `Copy_to_ms0` |
-| Go | `ef0:/PSP/THEME/Clean-PSP.ctf` on System Storage | `Copy_to_ef0` |
+| Memory Stick (`ms0:/`) | `Copy_to_ms0` | `PSP/THEME/Clean-PSP.ctf` and `PSP/GAME/CLEANPSPSETTINGS/EBOOT.PBP` |
+| PSP Go internal storage (`ef0:/`) | `Copy_to_ef0` | `PSP/THEME/Clean-PSP.ctf` and `PSP/GAME/CLEANPSPSETTINGS/EBOOT.PBP` |
 
-1. Back up the old theme. If Clean PSP is active, switch to **Settings > Theme Settings > Theme > Original** before replacing the file.
-2. Copy the downloaded CTF to the location above. If you downloaded the ZIP, use the CTF in the matching folder. **Updating?** Only the CTF has changed. Keep your existing plugins.
-3. Eject the drive, exit USB mode and open **Settings > Theme Settings > Theme**. Select the black Clean PSP thumbnail and choose **Apply**.
-4. Check **Theme Settings** and **USB Connection**. In Settings, let the analog stick center and push it straight down. If the list stays collapsed, check that ARK's **Disable Analog Stick** is off and restart VSH.
+Eject the drive, exit USB mode and apply Clean PSP from **Settings > Theme Settings > Theme**. The starter theme opens in Linear. The [guide](Installation.txt) covers CXMB setup, optional Go extras and recovery.
+
+**Already using Clean PSP?** Back up your CTF and its matching `.cps-*` files on a computer. To keep your customizations, install just the editor and save once to your supported theme. Reload it as described above. If the editor cannot find your theme, see [the supported versions and update instructions](Installation.txt) before replacing anything. Labels II in the repository is an older theme.
+
+If you tried the experimental V7 editor, back up the associated `CPS*.bin` files too. Saving in 6.3 removes scene layers from the theme and leaves the pictures and scene files on storage.
 
 ### If Settings or USB stops working on ARK-4
 
